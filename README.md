@@ -21,6 +21,7 @@ Welcome to my GitHub profile! I’m passionate about **data science**, **AI/ML**
 ### **Languages**:
 - Python
 - Java
+- PHP
 - HTML, CSS, JavaScript
 
 ### **Tools & Frameworks**:

@@ -10,6 +10,7 @@ Welcome to my GitHub profile! I’m passionate about **data science**, **AI/ML**
 ## 🔗 About Me
 
 - 🎓 Junior Pre-Applied Data Analysis Student at **University of Connecticut**
+- 🎓 Previously Graduated with an Associated in Applied Science- **Web Developement through Dual enrollment alongside my HS Diploma**
 - 💡 Looking to learn about solving complex problems with **AI/ML**, **Data Analysis**, and potential careers in **tech📲**
 - 🤝 Dedicated to leading teams to achieving impactful goals
 
